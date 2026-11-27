@@ -1,4 +1,4 @@
-# 👋 Bonjour, je suis Junior RAZAFINDRATSIZA
+# 👋 Hi there,
 
 ### Analytics Engineer | Data Consultant
 
